@@ -1,0 +1,45 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.mimocode/
+.DS_Store
+Thumbs.db
+
+# Datasets and split archives
+data/
+dataset_image/
+text_json_clean/
+text_json_final/
+mask/
+mask_block/
+*.zip
+*.z[0-9][0-9]
+
+# Training outputs, checkpoints, and logs
+output_dir/
+checkpoints/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Prediction/evaluation outputs
+result.json
+results/
